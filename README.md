@@ -139,12 +139,6 @@ plot the rest is a one-line change in `main.py`.
 | --- | --- |
 | <img src="hardware-setup.jpg" width="420" alt="Hardware setup"> | <img src="circuit-diagram.png" width="420" alt="Circuit diagram"> |
 
-### LCD & Status LEDs
-
-| LCD output | LEDs / status overlay |
-| ------------------- | --------------------- |
-| ![LCD](images/lcd-display.jpg) | ![LEDs on](images/leds-on.png) ![LEDs off](images/leds-off.png) |
-
 ## Authors
 
 - **Filipa Neves**
