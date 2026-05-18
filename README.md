@@ -135,9 +135,7 @@ plot the rest is a one-line change in `main.py`.
 
 ### Hardware
 
-| Physical setup | Circuit diagram |
-| --- | --- |
-| <img src="hardware-setup.jpg" width="420" alt="Hardware setup"> | <img src="circuit-diagram.png" width="420" alt="Circuit diagram"> |
+<img src="hardware-setup.jpg" width="300" alt="Hardware setup">&nbsp;&nbsp;<img src="circuit-diagram.png" width="300" alt="Circuit diagram">
 
 ## Authors
 
